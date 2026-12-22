@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img src="./assets/banner-light.svg" alt="Anish Dhandore. A dotted figure dances to match the mood being typed." width="100%"></picture>
 
-<p>I'm a software engineer in Los Angeles, building AI products that people actually use. I'm also building <a href="https://bridged-landing.vercel.app">Bridged</a>.</p>
+<p>I'm a software engineer in San Diego, California, building AI products that people actually use. I'm also building <a href="https://bridged-landing.vercel.app">Bridged</a>.</p>
 
 <a href="https://github.com/anishdhandore/Dance_AI_Cleanup"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dance-dark.svg"><img src="./assets/dance-light.svg" alt="" width="40%" align="left"></picture></a>
 <h3><a href="https://github.com/anishdhandore/Dance_AI_Cleanup">DanceAI</a></h3>
